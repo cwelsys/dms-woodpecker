@@ -35,4 +35,4 @@ PRs are open.
 
 ## Credits
 
-The woodpecker and its pecking animation come from [Woodpecker CI](https://github.com/woodpecker-ci/woodpecker), licensed under Apache 2.0 (see `LICENSE.woodpecker`).
+The woodpecker and its pecking animation come from [Woodpecker CI](https://github.com/woodpecker-ci/woodpecker), licensed under Apache 2.0 (see `assets/LICENSE.woodpecker`).
