@@ -1,11 +1,11 @@
 {
   "id": "woodpecker",
   "name": "Woodpecker",
-  "description": "Live Woodpecker CI pipeline runs in your bar, hidden when nothing is running",
+  "description": "a Live Woodpecker in your bar",
   "version": "1.0.0",
   "author": "cwel",
   "repo": "https://github.com/cwelsys/dms-woodpecker",
-  "icon": "rocket_launch",
+  "icon": "sync_problem",
   "license": "MIT",
   "type": "composite",
   "components": {
