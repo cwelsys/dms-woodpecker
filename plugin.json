@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "author": "cwel",
   "repo": "https://github.com/cwelsys/dms-woodpecker",
-  "icon": "sync_problem",
+  "icon": "raven",
   "license": "MIT",
   "type": "composite",
   "components": {
