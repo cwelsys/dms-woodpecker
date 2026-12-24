@@ -1,0 +1,24 @@
+{
+  "id": "woodpecker",
+  "name": "Woodpecker",
+  "description": "Live Woodpecker CI pipeline runs in your bar, hidden when nothing is running",
+  "version": "1.0.0",
+  "author": "cwel",
+  "repo": "https://github.com/cwelsys/dms-woodpecker",
+  "icon": "rocket_launch",
+  "license": "MIT",
+  "type": "composite",
+  "components": {
+    "daemon": "./WoodpeckerDaemon.qml",
+    "widget": "./WoodpeckerWidget.qml"
+  },
+  "settings": "./WoodpeckerSettings.qml",
+  "permissions": ["settings_read", "settings_write"],
+  "capabilities": ["daemon", "dankbar-widget"],
+  "category": "monitoring",
+  "requires_dms": ">=2.2.0",
+  "requires": ["bash", "curl", "jq"],
+  "dependencies": ["curl", "jq"],
+  "compositors": ["any"],
+  "distro": ["any"]
+}
